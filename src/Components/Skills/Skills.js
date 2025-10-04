@@ -8,7 +8,7 @@ import {
   FaReact,
   FaNodeJs,
   FaGithub,
-  FaPython,
+  FaPython
 } from "react-icons/fa";
 import {
   SiExpress,
@@ -28,6 +28,8 @@ import {
   SiKeras,
 } from "react-icons/si";
 import { FaCode } from "react-icons/fa";
+import { FcLinux } from "react-icons/fc";
+
 import "./Skills.css";
 
 const skillCategories = [
@@ -68,7 +70,8 @@ const skillCategories = [
       { icon: <SiGit />, name: "Git", color: "#F05032" },
       { icon: <SiDocker />, name: "Docker", color: "#2496ED" },
       { icon: <FaCode />, name: "Visual Studio Code", color: "#007ACC" },
-      { icon: <SiPostman />, name: "Postman", color: "#FF6C37" }
+      { icon: <SiPostman />, name: "Postman", color: "#FF6C37" },
+       { icon: <FcLinux />, name: "Linux", color: "#FCC624" }
     ],
   },
 ];
