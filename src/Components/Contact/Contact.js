@@ -39,16 +39,9 @@ export default function Contact() {
         >
           <i className="fas fa-code"></i>
         </a>
+        
         <a
-          href="https://www.instagram.com/_shreya_mahadev_/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="social-icon instagram"
-        >
-          <i className="fab fa-instagram"></i>
-        </a>
-        <a
-          href="https://twitter.com/_shreya_mahadev"
+          href="https://x.com/ShreyaMahadev"
           target="_blank"
           rel="noopener noreferrer"
           className="social-icon x"

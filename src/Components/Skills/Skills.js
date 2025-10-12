@@ -7,9 +7,10 @@ import {
   FaJsSquare,
   FaReact,
   FaNodeJs,
-  FaGithub,
+  //FaGithub,
   FaPython
 } from "react-icons/fa";
+import { BsGithub } from "react-icons/bs";
 import {
   SiExpress,
   SiMongodb,
@@ -66,7 +67,7 @@ const skillCategories = [
   {
     title: "Tools",
     skills: [
-      { icon: <FaGithub />, name: "GitHub", color: "#333333" },
+      { icon: <BsGithub />, name: "GitHub", color: "#333333" },
       { icon: <SiGit />, name: "Git", color: "#F05032" },
       { icon: <SiDocker />, name: "Docker", color: "#2496ED" },
       { icon: <FaCode />, name: "Visual Studio Code", color: "#007ACC" },
