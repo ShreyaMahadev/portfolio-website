@@ -52,7 +52,7 @@ function App() {
           data-aos="fade-up"
           data-aos-delay="300"
         >
-          🚀 Full Stack Developer | Machine Learning Enthusiast | Tech Explorer
+          🚀Full Stack Developer | 📊Data Analytics | 🤖Machine Learning | 🌐Tech Explorer
         </p>
         <p 
           className="subtitle text-center"

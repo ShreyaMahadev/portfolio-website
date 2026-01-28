@@ -8,7 +8,8 @@ import {
   FaReact,
   FaNodeJs,
   //FaGithub,
-  FaPython
+  FaPython,
+  FaSnowflake
 } from "react-icons/fa";
 import { BsGithub } from "react-icons/bs";
 import {
@@ -26,8 +27,10 @@ import {
   SiGit,
   SiNumpy,
   SiPandas,
-  SiKeras,
-} from "react-icons/si";
+  SiKeras} from "react-icons/si";
+import { VscAzureDevops } from "react-icons/vsc";
+
+
 import { FaCode } from "react-icons/fa";
 import { FcLinux } from "react-icons/fc";
 
@@ -51,17 +54,16 @@ const skillCategories = [
     ],
   },
   {
-    title: "AI/ML",
+    title: "AI/ML & Data Science",
     skills: [
       { icon: <FaPython />, name: "Python", color: "#3776AB" },
       { icon: <SiNumpy />, name: "NumPy", color: "#013243" },
       { icon: <SiPandas />, name: "Pandas", color: "#150458" },
       { icon: <FaCode />, name: "Matplotlib", color: "#11557c" },
       { icon: <SiKeras />, name: "Keras", color: "#D00000" },
-      { icon: <SiTensorflow />, name: "TensorFlow", color: "#FF6F00" },
-      { icon: <SiPytorch />, name: "PyTorch", color: "#EE4C2C" },
       { icon: <SiScikitlearn />, name: "Scikit-learn", color: "#F7931E" },
-      { icon: <SiOpencv />, name: "OpenCV", color: "#5C3EE8" },
+      { icon: <SiTensorflow />, name: "TensorFlow", color: "#FF6F00" },
+      { icon: <FaSnowflake />, name: "Snowflake", color: "#28A9E0" },
     ],
   },
   {
@@ -70,9 +72,10 @@ const skillCategories = [
       { icon: <BsGithub />, name: "GitHub", color: "#333333" },
       { icon: <SiGit />, name: "Git", color: "#F05032" },
       { icon: <SiDocker />, name: "Docker", color: "#2496ED" },
-      { icon: <FaCode />, name: "Visual Studio Code", color: "#007ACC" },
+      { icon: <FaCode />, name: "VS Code", color: "#007ACC" },
       { icon: <SiPostman />, name: "Postman", color: "#FF6C37" },
-       { icon: <FcLinux />, name: "Linux", color: "#FCC624" }
+       { icon: <FcLinux />, name: "Linux", color: "#FCC624" },
+      { icon: <VscAzureDevops />, name: "Azure DevOps", color: "#0078D7" },
     ],
   },
 ];

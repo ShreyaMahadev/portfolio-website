@@ -7,7 +7,7 @@ export default function About() {
       <div className="container">
         {/* Circular Profile Picture */}
         <img
-          src="/profile_pic.jpg" // Replace with your image URL
+          src="/profile_pic.jpeg" // Replace with your image URL
           alt="Profile"
           className="profile-picture"
         />
