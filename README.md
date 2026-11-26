@@ -66,7 +66,6 @@ Feel free to connect with me:
 
 - **GitHub**: [ShreyaMahadev](https://github.com/ShreyaMahadev)
 - **LinkedIn**: [Shreya M](https://www.linkedin.com/in/shreya-m-66681525a/)
-- **Email**: [ShreyaMahadev100@gmail.com](mailto:ShreyaMahadev100@gmail.com)
 
 ## License
 

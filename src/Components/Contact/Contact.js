@@ -40,14 +40,14 @@ export default function Contact() {
           <i className="fas fa-code"></i>
         </a>
         
-        <a
+        {/* <a
           href="https://x.com/ShreyaMahadev"
           target="_blank"
           rel="noopener noreferrer"
           className="social-icon x"
         >
           <i className="fab fa-x-twitter"></i>
-        </a>
+        </a> */}
       </div>
 
       <p className="contact-message">
